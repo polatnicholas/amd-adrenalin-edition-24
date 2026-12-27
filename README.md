@@ -62,3 +62,4 @@ Set one conservative custom fan curve on day one and leave the rest at defaults 
 AMD, Radeon, and Adrenalin are trademarks of Advanced Micro Devices, Inc. Windows is a trademark of Microsoft Corporation. This page is an independent write-up and is not affiliated with or endorsed by either company.
 
 <!-- m:a5121363c5 -->
+
